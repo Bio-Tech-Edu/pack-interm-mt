@@ -61,7 +61,7 @@ BALCAÇAR, Pâmella Araújo; THEODORO, Thais Silva Verão. **PACK Interativo —
 }
 ```
 
-Os metadados completos de citação também estão disponíveis no arquivo CITATION.cff na raiz deste repositório.
+Os metadados completos de citação também estão disponíveis no arquivo [CITATION.cff](./CITATION.cff) na raiz deste repositório.
 
 ## 7. Créditos
 
