@@ -1,38 +1,28 @@
 cff-version: 1.2.0
-title: "PACK Interativo — Água, óleo e o "superpoder" do detergente: Forças Intermoleculares"
 message: "Se você utilizar este Objeto de Aprendizagem Digital em suas pesquisas ou aulas, por favor cite-o utilizando os metadados abaixo."
+title: 'PACK Interativo — Água, óleo e o "superpoder" do detergente: Forças Intermoleculares'
 type: software
 authors:
-- family-names: "Araújo Balcaçar"
-given-names: "Pâmella"
-orcid: "https://orcid.org/0000-0002-1542-8566"
-affiliation: "Secretaria de Estado de Educação de Mato Grosso (SEDUC-MT)"
-- family-names: "Verão Theodoro"
-given-names: "Thais Silva"
-orcid: "https://orcid.org/0000-0002-9053-7121"
-affiliation: "Secretaria de Estado de Educação de Mato Grosso (SEDUC-MT)"
-version: "1.0.0"
+  - family-names: Araújo Balcaçar
+    given-names: Pâmella
+    orcid: https://orcid.org/0000-0002-1542-8566
+    affiliation: Secretaria de Estado de Educação de Mato Grosso (SEDUC-MT)
+  - family-names: Verão Theodoro
+    given-names: Thais Silva
+    orcid: https://orcid.org/0000-0002-9053-7121
+    affiliation: Secretaria de Estado de Educação de Mato Grosso (SEDUC-MT)
+version: 1.0.0
 date-released: 2026-12-31
-doi: "10.5281/zenodo.25836448"
-url: "https://bio-tech-edu.github.io/pack-interm-mt/"
-repository-code: "https://github.com/Bio-Tech-Edu/pack-interm-mt"
-preferred-citation:
-  type: @software
-  authors:
-  - family-names: "Araújo Balcaçar"
-  given-names: "Pâmella"
-  orcid: "https://orcid.org/0000-0002-1542-8566"
-  affiliation: "Secretaria de Estado de Educação de Mato Grosso (SEDUC-MT)"
-  - family-names: "Verão Theodoro"
-  given-names: "Thais Silva"
-  orcid: "https://orcid.org/0000-0002-9053-7121"
-  affiliation: "Secretaria de Estado de Educação de Mato Grosso (SEDUC-MT)"
-  version: "1.0.0"
-  date-released: 2026-12-31
-  doi: "10.5281/zenodo.25836448"
-  url: "https://bio-tech-edu.github.io/pack-interm-mt/"
-  repository-code: "https://github.com/Bio-Tech-Edu/pack-interm-mt"
-  
-abstract: "Roteiro de Aprendizagem Interativo desenvolvido no padrão PACK – Visão do Estudante (Plurall) para o Projeto Pré-Enem Digit@l MT (SEDUC-MT). Voltado a estudantes do Ensino Médio, aborda polaridade molecular, forças intermoleculares, solubilidade e ação de tensoativos (sabões e detergentes) por meio de Metodologias Ativas, Aprendizagem Baseada em Problemas (ABP), microlearning, explorador interativo de micelas e quiz padrão ENEM com feedback por distrator e suporte a xAPI."
-keywords: "Objeto de Aprendizagem Digital", "PACK Interativo", "Forças Intermoleculares", "Química", "Ensino Médio", "Metodologias Ativas".
-license: "MIT"
+doi: 10.5281/zenodo.25836448
+url: https://bio-tech-edu.github.io/pack-interm-mt/
+repository-code: https://github.com/Bio-Tech-Edu/pack-interm-mt
+abstract: >-
+  Roteiro de Aprendizagem Interativo desenvolvido no padrão PACK – Visão do Estudante (Plurall) para o Projeto Pré-Enem Digit@l MT (SEDUC-MT). Voltado a estudantes do Ensino Médio, aborda polaridade molecular, forças intermoleculares, solubilidade e ação de tensoativos (sabões e detergentes) por meio de Metodologias Ativas, Aprendizagem Baseada em Problemas (ABP), microlearning, explorador interativo de micelas e quiz padrão ENEM com feedback por distrator e suporte a xAPI.
+keywords:
+  - Objeto de Aprendizagem Digital
+  - PACK Interativo
+  - Forças Intermoleculares
+  - Química
+  - Ensino Médio
+  - Metodologias Ativas
+license: MIT
