@@ -38,9 +38,42 @@ O arquivo `js/app.js` detecta automaticamente a presença do objeto global `wind
 - [Relatório de Uso Responsável de IA](docs/RELATORIO_USO_IA.md)
 - [Plano de Sprints (Pós-ENEM 2026)](docs/PLANO_DE_SPRINTS.md)
 
-## 6. Créditos
+## 6. Como Citar
+
+Se você utilizar este Objeto de Aprendizagem Digital (OAD) em suas aulas, formações ou pesquisas acadêmicas, por favor cite-o conforme o padrão abaixo:
+
+**Formato ABNT (NBR 6023)**
+
+BALCAÇAR, Pâmella Araújo; THEODORO, Thais Silva Verão. **PACK Interativo — Água, óleo e o "superpoder" do detergente: Forças Intermoleculares.** Versão 1.0.0. [S. l.]: Zenodo, 2026. Software. DOI: 10.5281/zenodo.25836448. Disponível em: https://doi.org/10.5281/zenodo.25836448. Acesso em: 00 mes. 0000.
+
+- BibTeX - copie e cole.
+```BibTeX
+
+@software{balcacar_2026_25836448,
+  author       = {Balcaçar, Pâmella Araújo and Theodoro, Thais Silva Verão},
+  title        = {{PACK Interativo — Água, óleo e o "superpoder" do detergente: Forças Intermoleculares}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.25836448},
+  url          = {https://doi.org/10.5281/zenodo.25836448}
+}
+```
+
+Os metadados completos de citação também estão disponíveis no arquivo CITATION.cff na raiz deste repositório.
+
+## 7. Créditos
+
+**Autoria:** 
+Pâmella Araújo Balcaçar — Secretaria de Estado de Educação de Mato Grosso (SEDUC-MT)
+Thais Silva Verão Theodoro — Secretaria de Estado de Educação de Mato Grosso (SEDUC-MT)
 
 **🧬 Feito com carinho para os estudantes de Mato Grosso 🧬**
+
+*"A ciência precisa de você — como sempre precisou das mulheres que a construíram."*
+
+
 <div align="center">
   <img src="assets/biotech_edudesign.png" alt="Bio+Tech EduDesign" height="60">
   <img src="assets/pre_enem.png" alt="Pré-Enem Digit@l MT" height="60">
