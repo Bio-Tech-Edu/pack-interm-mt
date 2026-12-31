@@ -71,9 +71,6 @@ Thais Silva Verão Theodoro — Secretaria de Estado de Educação de Mato Gross
 
 **🧬 Feito com carinho para os estudantes de Mato Grosso 🧬**
 
-*"A ciência precisa de você — como sempre precisou das mulheres que a construíram."*
-
-
 <div align="center">
   <img src="assets/biotech_edudesign.png" alt="Bio+Tech EduDesign" height="60">
   <img src="assets/pre_enem.png" alt="Pré-Enem Digit@l MT" height="60">
